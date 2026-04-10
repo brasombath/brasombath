@@ -4,7 +4,8 @@ This is a simple personal website you can publish with GitHub Pages.
 
 ## Files
 
-- `index.html` contains the page content.
+- `index.html` contains the home page content.
+- `about.html` contains the About page.
 - `styles.css` controls the design and layout.
 - `script.js` adds a small scroll animation.
 

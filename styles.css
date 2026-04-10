@@ -185,6 +185,13 @@ body::before {
   color: var(--text);
 }
 
+.section-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
 .hero-card {
   border-radius: 28px;
   padding: 1.75rem;
@@ -267,6 +274,18 @@ body::before {
 
 .contact-links a {
   font-weight: 500;
+}
+
+.site-nav a[aria-current="page"] {
+  color: var(--accent);
+}
+
+.about-page {
+  padding-top: 2rem;
+}
+
+.page-hero {
+  padding-top: 0;
 }
 
 .reveal {
