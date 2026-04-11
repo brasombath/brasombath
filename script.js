@@ -12,7 +12,9 @@ const observer = new IntersectionObserver(
   }
 );
 
-document.querySelectorAll(".section, .hero-copy, .hero-card, .project-card").forEach((element) => {
+document.querySelectorAll(
+  ".section, .hero-copy, .hero-card, .project-card, .blog-post"
+).forEach((element) => {
   element.classList.add("reveal");
   observer.observe(element);
 });
