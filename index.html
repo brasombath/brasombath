@@ -6,20 +6,24 @@
     <title>Brendon Rasombath | Personal Website</title>
     <meta
       name="description"
-      content="Personal website for Brendon Rasombath featuring work, skills, and ways to connect."
+      content="Personal website for Brendon Rasombath featuring work, writing, and ways to connect."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <p class="availability-bar">
+      Open to new opportunities — <a href="#contact">Let’s talk</a>
+    </p>
     <div class="page-shell">
       <header class="site-header">
-        <p class="eyebrow">Personal Website</p>
+        <a class="site-logo" href="index.html">Brendon Rasombath</a>
         <nav class="site-nav" aria-label="Primary">
           <a href="about.html">About</a>
           <a href="projects.html">Projects</a>
@@ -28,100 +32,292 @@
         </nav>
       </header>
 
-      <main>
-        <section class="hero">
+      <main id="main">
+        <section class="hero hero--home hero--split">
           <div class="hero-copy">
-            <p class="intro">Hello, I'm</p>
-            <h1>Brendon Rasombath</h1>
-            <p class="hero-text">
+            <p class="hero-kicker">Hello, I’m</p>
+            <h1 class="display-name">Brendon Rasombath</h1>
+            <p class="hero-role">Developer &amp; builder</p>
+            <p class="hero-lead">
               I build thoughtful digital experiences, learn quickly, and care
-              about making useful things that feel good to use.
+              about shipping useful things that feel good to use. This site is my
+              portfolio hub—case studies, writing, and how to reach me.
             </p>
             <div class="hero-actions">
-              <a class="button primary" href="#projects">View my work</a>
-              <a class="button secondary" href="#contact">Get in touch</a>
+              <a class="button primary link-arrow" href="#work">View work</a>
+              <a class="button button-ghost" href="#contact">Get in touch</a>
             </div>
           </div>
           <aside class="hero-card">
             <p class="card-label">Right now</p>
-            <p class="card-title">Building my corner of the internet.</p>
+            <p class="card-title">Growing this site as I ship more work.</p>
             <p class="card-text">
-              This site is a simple starting point I can keep updating as my
-              projects and goals evolve.
+              Replace this blurb with a metric, focus area, or one line on what
+              you want people to know first.
             </p>
           </aside>
         </section>
 
-        <section class="section" id="about">
-          <div class="section-heading">
-            <p class="eyebrow">About</p>
-            <h2>A short introduction</h2>
+        <div class="marquee-wrap" aria-hidden="true">
+          <div class="marquee">
+            <div class="marquee-group">
+              <span>Frontend</span>
+              <span>Product thinking</span>
+              <span>UI &amp; UX</span>
+              <span>Responsive web</span>
+              <span>Design systems</span>
+              <span>JavaScript</span>
+              <span>Accessibility</span>
+              <span>Iteration</span>
+            </div>
+            <div class="marquee-group" aria-hidden="true">
+              <span>Frontend</span>
+              <span>Product thinking</span>
+              <span>UI &amp; UX</span>
+              <span>Responsive web</span>
+              <span>Design systems</span>
+              <span>JavaScript</span>
+              <span>Accessibility</span>
+              <span>Iteration</span>
+            </div>
           </div>
-          <div class="about-grid">
-            <p>
-              I’m creating this site to share what I’m working on, what I’m
-              learning, and how to reach me. It’s intentionally simple so it can
-              grow with me.
-            </p>
-            <p>
-              You can replace this text with your own bio, experience, goals, or
-              anything else you want visitors to know right away!!
-            </p>
+        </div>
+
+        <section class="section section--border-top section--tight" id="work">
+          <header class="section-intro">
+            <span class="section-label">Portfolio</span>
+            <h2>Selected work</h2>
+          </header>
+          <div class="work-rows">
+            <article class="work-row">
+              <span class="work-row-num">01</span>
+              <div class="work-row-body">
+                <h3>Lead case study</h3>
+                <p class="work-meta">
+                  <strong>Featured project</strong>
+                  <span>Case study · Web</span>
+                </p>
+                <p class="work-desc">
+                  Your strongest project: problem, approach, outcome, and
+                  process on a dedicated page—built for recruiters and peers who
+                  want depth.
+                </p>
+                <a class="work-link-item" href="case-studies/lead.html">
+                  View case study
+                  <span>Product, frontend, narrative</span>
+                </a>
+                <div class="work-tags">
+                  <span>Case study</span>
+                  <span>Frontend</span>
+                  <span>Product</span>
+                </div>
+              </div>
+            </article>
+            <article class="work-row">
+              <span class="work-row-num">02</span>
+              <div class="work-row-body">
+                <h3>Second project</h3>
+                <p class="work-meta">
+                  <strong>Supporting project</strong>
+                  <span>Case study</span>
+                </p>
+                <p class="work-desc">
+                  Show a different skill or audience from your lead piece—research,
+                  systems, or launch story.
+                </p>
+                <a class="work-link-item" href="case-studies/second.html">
+                  View case study
+                  <span>Research · UI systems</span>
+                </a>
+                <div class="work-tags">
+                  <span>Research</span>
+                  <span>UI</span>
+                </div>
+              </div>
+            </article>
+            <article class="work-row">
+              <span class="work-row-num">03</span>
+              <div class="work-row-body">
+                <h3>Third project</h3>
+                <p class="work-meta">
+                  <strong>Build or experiment</strong>
+                  <span>Case study</span>
+                </p>
+                <p class="work-desc">
+                  Technical depth, collaboration, or something that stretches what
+                  visitors think you can do.
+                </p>
+                <a class="work-link-item" href="case-studies/third.html">
+                  View case study
+                  <span>Development · responsive</span>
+                </a>
+                <div class="work-tags">
+                  <span>Development</span>
+                  <span>Web</span>
+                </div>
+              </div>
+            </article>
           </div>
           <div class="section-actions">
-            <a class="button secondary" href="about.html">Read the full About page</a>
+            <a class="button secondary" href="projects.html">All projects &amp; archive</a>
           </div>
         </section>
 
-        <section class="section" id="projects">
-          <div class="section-heading">
-            <p class="eyebrow">Projects</p>
-            <h2>Things I want to highlight</h2>
+        <section class="section" id="services">
+          <header class="section-intro">
+            <span class="section-label">What I do</span>
+            <h2>How I can help</h2>
+          </header>
+          <div class="services-grid">
+            <article class="service-card">
+              <p class="service-card-num">01</p>
+              <h3>Build &amp; ship</h3>
+              <p>
+                From layout and components to performance and accessible UI—web
+                experiences you can maintain.
+              </p>
+              <ul class="service-list">
+                <li><span>01</span> Frontend implementation</li>
+                <li><span>02</span> Responsive &amp; semantic HTML/CSS</li>
+                <li><span>03</span> Interaction polish</li>
+                <li><span>04</span> Collaboration with design</li>
+              </ul>
+            </article>
+            <article class="service-card">
+              <p class="service-card-num">02</p>
+              <h3>Product thinking</h3>
+              <p>
+                Clarify goals, tradeoffs, and user flows so the right thing gets
+                built—not just the first idea.
+              </p>
+              <ul class="service-list">
+                <li><span>01</span> Problem framing</li>
+                <li><span>02</span> Lightweight research</li>
+                <li><span>03</span> Iteration &amp; feedback</li>
+                <li><span>04</span> Documentation</li>
+              </ul>
+            </article>
+            <article class="service-card">
+              <p class="service-card-num">03</p>
+              <h3>Communication</h3>
+              <p>
+                Clear writeups, case studies, and async updates so teams stay
+                aligned.
+              </p>
+              <ul class="service-list">
+                <li><span>01</span> Case studies</li>
+                <li><span>02</span> Blog &amp; notes</li>
+                <li><span>03</span> Presentations</li>
+                <li><span>04</span> Handoff-ready specs</li>
+              </ul>
+            </article>
           </div>
-          <div class="project-grid">
-            <article class="project-card">
-              <p class="project-number">01</p>
-              <h3>Featured Project</h3>
+        </section>
+
+        <section class="section section--border-top" id="kind-words">
+          <header class="section-intro">
+            <span class="section-label">Kind words</span>
+            <h2>Testimonials</h2>
+          </header>
+          <div class="testimonials-grid">
+            <figure class="testimonial">
+              <blockquote>
+                Replace this with a real quote from a teammate, mentor, or client
+                when you have one—it adds a lot of trust.
+              </blockquote>
+              <figcaption>
+                <cite>
+                  <span class="testimonial-name">Your contact’s name</span>
+                  <span class="testimonial-role">Role · Company</span>
+                </cite>
+              </figcaption>
+            </figure>
+            <figure class="testimonial">
+              <blockquote>
+                Add a second testimonial here, or delete one card until you have
+                enough to fill the grid.
+              </blockquote>
+              <figcaption>
+                <cite>
+                  <span class="testimonial-name">Another name</span>
+                  <span class="testimonial-role">Role · Organization</span>
+                </cite>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="section" id="writing">
+          <header class="section-heading">
+            <div>
+              <p class="eyebrow">Writing</p>
+              <h2>From the blog</h2>
+            </div>
+            <a class="text-link link-arrow" href="blog.html">View all posts</a>
+          </header>
+          <div class="blog-preview-grid">
+            <a class="blog-preview-card" href="blog.html">
+              <span class="blog-cat">Update</span>
+              <h3>Welcome to the blog</h3>
               <p>
-                A dedicated case study page with space for the problem, process,
-                tools, and outcome behind one standout project.
+                Replace with a real post summary. One or two sentences is enough
+                for the home page.
               </p>
-              <a class="text-link" href="projects.html">Open project page</a>
-            </article>
-            <article class="project-card">
-              <p class="project-number">02</p>
-              <h3>Creative Experiment</h3>
+              <span class="blog-preview-meta">Apr 10, 2026 · 3 min read</span>
+            </a>
+            <a class="blog-preview-card" href="blog.html">
+              <span class="blog-cat">Draft</span>
+              <h3>Second post title</h3>
               <p>
-                Use this space for a design, coding challenge, class project, or
-                something you're proud of.
+                Point these cards at real URLs when your posts live on separate
+                pages.
               </p>
-            </article>
-            <article class="project-card">
-              <p class="project-number">03</p>
-              <h3>What’s Next</h3>
+              <span class="blog-preview-meta">Date TBD</span>
+            </a>
+            <a class="blog-preview-card" href="blog.html">
+              <span class="blog-cat">Ideas</span>
+              <h3>Third post title</h3>
               <p>
-                Share what you’re currently learning or the kind of work you’d
-                like to do next.
+                Keep categories short—readers scan the row before they click.
               </p>
-            </article>
+              <span class="blog-preview-meta">Date TBD</span>
+            </a>
+          </div>
+          <div class="newsletter-strip">
+            <p>
+              <strong>Stay in the loop.</strong> New posts on building, tools,
+              and lessons from projects. (Hook this up to a form or newsletter
+              tool when you’re ready.)
+            </p>
+            <a class="button secondary" href="index.html#contact">Notify me →</a>
           </div>
         </section>
 
         <section class="section contact-section" id="contact">
-          <div class="section-heading">
-            <p class="eyebrow">Contact</p>
+          <header class="section-intro">
+            <span class="section-label">Contact</span>
             <h2>Let’s connect</h2>
-          </div>
+          </header>
           <div class="contact-card">
             <p>
-              Update these links with your real profiles when you're ready to
-              publish.
+              Reach out by email or find me on GitHub and LinkedIn. Swap in
+              Calendly or another link if you use one.
             </p>
             <div class="contact-links">
-              <a href="mailto:brasombath@gmail.com">Gmail</a>
+              <a href="mailto:brasombath@gmail.com">Email</a>
               <a href="https://github.com/brasombath">GitHub</a>
               <a href="https://www.linkedin.com/in/brendon-rasombath/">LinkedIn</a>
             </div>
+          </div>
+        </section>
+
+        <section class="footer-cta" aria-labelledby="footer-cta-heading">
+          <h2 id="footer-cta-heading">
+            Let’s build <span class="word-accent">something</span> together.
+          </h2>
+          <div class="section-actions">
+            <a class="button primary link-arrow" href="mailto:brasombath@gmail.com">Say hello</a>
+            <a class="button button-ghost" href="projects.html">See work</a>
           </div>
         </section>
       </main>

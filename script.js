@@ -13,7 +13,20 @@ const observer = new IntersectionObserver(
 );
 
 document.querySelectorAll(
-  ".section, .hero-copy, .hero-card, .project-card, .blog-post"
+  [
+    ".section",
+    ".hero-copy",
+    ".hero-card",
+    ".project-card",
+    ".blog-post",
+    ".work-row",
+    ".service-card",
+    ".testimonial",
+    ".blog-preview-card",
+    ".newsletter-strip",
+    ".footer-cta",
+    ".marquee-wrap",
+  ].join(", ")
 ).forEach((element) => {
   element.classList.add("reveal");
   observer.observe(element);

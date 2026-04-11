@@ -11,15 +11,16 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <div class="page-shell">
       <header class="site-header">
-        <p class="eyebrow">Writing</p>
+        <a class="site-logo" href="index.html">Brendon Rasombath</a>
         <nav class="site-nav" aria-label="Primary">
           <a href="index.html">Home</a>
           <a href="about.html">About</a>
@@ -29,32 +30,31 @@
         </nav>
       </header>
 
-      <main class="blog-page">
-        <section class="hero page-hero">
+      <main class="blog-page" id="main">
+        <section class="hero page-hero hero--split">
           <div class="hero-copy">
-            <p class="intro">Blog</p>
-            <h1>Notes, updates, and things I am figuring out.</h1>
+            <p class="hero-kicker">Writing</p>
+            <h1>Notes &amp; updates</h1>
             <p class="hero-text">
-              A place for longer thoughts than a bio line—project lessons,
-              tools, and whatever is worth writing down. Add real posts as you
-              publish them.
+              Longer thoughts than a bio line—project lessons, tools, and whatever
+              is worth writing down. Add real posts as you publish them.
             </p>
           </div>
           <aside class="hero-card">
-            <p class="card-label">How to use this page</p>
-            <p class="card-title">Swap placeholders for real articles.</p>
+            <p class="card-label">Tip</p>
+            <p class="card-title">Match the home page cards.</p>
             <p class="card-text">
-              Each entry below can link to a separate HTML file, an external
-              platform, or a section on this page—whatever fits your workflow.
+              When a post goes live, update both this list and the “From the
+              blog” previews on the home page.
             </p>
           </aside>
         </section>
 
-        <section class="section" id="posts">
-          <div class="section-heading">
-            <p class="eyebrow">Posts</p>
+        <section class="section section--border-top" id="posts">
+          <header class="section-intro">
+            <span class="section-label">Posts</span>
             <h2>Latest writing</h2>
-          </div>
+          </header>
           <div class="blog-list">
             <article class="blog-post">
               <p class="blog-post-meta">
@@ -66,7 +66,7 @@
                 Replace this with your first real post summary. Keep excerpts to
                 one or two sentences so the list stays easy to scan.
               </p>
-              <a class="text-link" href="#">Read post</a>
+              <a class="text-link link-arrow" href="#">Read post</a>
             </article>
             <article class="blog-post">
               <p class="blog-post-meta">
@@ -78,7 +78,7 @@
                 When you add another article, duplicate a block like this and
                 point the link to your new page or URL.
               </p>
-              <a class="text-link" href="#">Read post</a>
+              <a class="text-link link-arrow" href="#">Read post</a>
             </article>
             <article class="blog-post">
               <p class="blog-post-meta">
@@ -89,20 +89,20 @@
               <p class="blog-post-excerpt">
                 Tags are optional—use them for topics, status, or series names.
               </p>
-              <a class="text-link" href="#">Read post</a>
+              <a class="text-link link-arrow" href="#">Read post</a>
             </article>
           </div>
         </section>
 
         <section class="section contact-section">
-          <div class="section-heading">
-            <p class="eyebrow">Elsewhere</p>
-            <h2>More from me</h2>
-          </div>
           <div class="contact-card">
+            <header class="section-intro">
+              <span class="section-label">Elsewhere</span>
+              <h2>More from me</h2>
+            </header>
             <p>
-              Case studies and project work live on the Projects page. Reach out
-              from the home page if you want to talk.
+              Case studies live on Projects. Say hello from the home page if you
+              want to talk.
             </p>
             <div class="section-actions">
               <a class="button primary" href="projects.html">View projects</a>
