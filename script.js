@@ -12,22 +12,29 @@ const observer = new IntersectionObserver(
   }
 );
 
-document.querySelectorAll(
-  [
-    ".section",
-    ".hero-copy",
-    ".hero-card",
-    ".project-card",
-    ".blog-post",
-    ".work-row",
-    ".service-card",
-    ".testimonial",
-    ".blog-preview-card",
-    ".newsletter-strip",
-    ".footer-cta",
-    ".marquee-wrap",
-  ].join(", ")
-).forEach((element) => {
-  element.classList.add("reveal");
-  observer.observe(element);
+document
+  .querySelectorAll(
+    [
+      ".section",
+      ".hero-copy",
+      ".hero-card",
+      ".project-card",
+      ".project-row",
+      ".blog-post",
+    ].join(", ")
+  )
+  .forEach((element) => {
+    element.classList.add("reveal");
+    observer.observe(element);
+  });
+
+document.querySelectorAll("[data-theme-toggle]").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    const current = document.documentElement.getAttribute("data-theme") || "light";
+    const next = current === "dark" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", next);
+    try {
+      localStorage.setItem("theme", next);
+    } catch (e) {}
+  });
 });
